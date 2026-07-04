@@ -4,6 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Yuvan Kumar — AI Product Manager</title>
+<link rel="icon" type="image/svg+xml" href="icon-mark.svg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta name="theme-color" content="#16161B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -92,8 +96,9 @@
     max-width:var(--wide); margin:0 auto; padding:0 28px;
     height:60px; display:flex; align-items:center; justify-content:space-between;
   }
-  .nav-mark{font-family:var(--font-display); font-size:16px; font-weight:500;}
+  .nav-mark{font-family:var(--font-display); font-size:16px; font-weight:500; display:flex; align-items:center; gap:10px;}
   .nav-mark .dot{color:var(--accent);}
+  .nav-logo{width:26px; height:26px; flex-shrink:0;}
   .nav-links{display:flex; gap:22px; flex-wrap:wrap;}
   .nav-links a{
     font-family:var(--font-mono); font-size:15px; font-weight:600; color:var(--text-muted);
@@ -328,7 +333,16 @@
     <span>V1.2 · LAST SHIPPED JUL 2026</span>
   </div>
   <div class="nav-inner">
-    <div class="nav-mark">Yuvan<span class="dot">.</span></div>
+    <div class="nav-mark">
+      <svg class="nav-logo" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="0" y="0" width="64" height="64" rx="14" ry="14" fill="#16161B"/>
+        <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" ry="13.25" fill="none" stroke="#2B2B31" stroke-width="1.5"/>
+        <path d="M 20 15 L 14 15 L 14 49 L 20 49" stroke="#E3A548" stroke-width="4" fill="none" stroke-linecap="square"/>
+        <path d="M 44 15 L 50 15 L 50 49 L 44 49" stroke="#E3A548" stroke-width="4" fill="none" stroke-linecap="square"/>
+        <text x="32" y="37.5" font-size="16" font-weight="700" fill="#EDEDEE" font-family="'IBM Plex Mono', monospace" text-anchor="middle">YK</text>
+      </svg>
+      Yuvan<span class="dot">.</span>
+    </div>
     <div class="nav-links">
       <a href="#about" data-nav="about">--about</a>
       <a href="#experience" data-nav="experience">--experience</a>
@@ -708,7 +722,7 @@ const navObserver = new IntersectionObserver((entries)=>{
       navLinks.forEach(l=>l.classList.toggle('active', l.dataset.nav===id));
     }
   });
-}, {threshold:0.5, rootMargin:"-80px 0px -60% 0px"});
+}, {threshold:0, rootMargin:"-80px 0px -60% 0px"});
 navSections.forEach(s=>{ if(s) navObserver.observe(s); });
 
 // ---------- ASK Q&A ----------

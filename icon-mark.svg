@@ -1,0 +1,9 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="64" height="64" rx="14" ry="14" fill="#16161B"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" ry="13.25" fill="none" stroke="#2B2B31" stroke-width="1.5"/>
+
+  <path d="M 20 15 L 14 15 L 14 49 L 20 49" stroke="#E3A548" stroke-width="4" fill="none" stroke-linecap="square"/>
+  <path d="M 44 15 L 50 15 L 50 49 L 44 49" stroke="#E3A548" stroke-width="4" fill="none" stroke-linecap="square"/>
+
+  <text x="32" y="37.5" font-size="16" font-weight="700" fill="#EDEDEE" font-family="'IBM Plex Mono', 'DejaVu Sans Mono', monospace" text-anchor="middle">YK</text>
+</svg>
